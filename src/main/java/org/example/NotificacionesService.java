@@ -1,7 +1,9 @@
+package org.example;
+
 public class NotificacionesService {
     private EmailService emailService;
-    private SMSService smsService;  
-    private RedSocialService redSocialService; 
+    private SMSService smsService;
+    private RedSocialService redSocialService;
 
     public NotificacionesService() {
         this.emailService = new EmailService();
@@ -20,5 +22,6 @@ public class NotificacionesService {
         redSocialService.enviarNotificacionRS(usuario, mensaje, redsocial);
     }
 
-    
+
 }
+
